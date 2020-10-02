@@ -9,6 +9,8 @@ mirror download <github-repo-path> <template-name>
 mirror download tmrts/mirror-license license
 ```
 
+<!-------------------------------------------------------------------->
+
 The downloaded template will be saved to local `mirror` registry.
 
 ## Save Local Template
@@ -19,6 +21,8 @@ mirror save <template-path> <template-name>
 mirror save ~/mirror-license license
 ```
 
+<!-------------------------------------------------------------------->
+
 The saved template will be saved to local `mirror` registry.
 
 ## Use Template
@@ -27,6 +31,8 @@ In order to use a template from template registry use the following command:
 ```bash
 mirror use <template-name> <target-dir>
 mirror use license ~/Workspace/example-project/
-``
+```
 
 You will be prompted for values when using a template.
+
+<!-------------------------------------------------------------------->
